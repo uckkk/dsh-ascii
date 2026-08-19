@@ -5,3 +5,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-ascii
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-ascii
+```
